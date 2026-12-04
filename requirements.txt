@@ -1,6 +1,8 @@
-streamlit>=1.32
-pandas>=2.0
-numpy>=1.24
-scipy>=1.10
+# Select Python 3.12 in Streamlit Community Cloud > App settings > Advanced settings.
+# scikit-learn is pinned to match the serialized recommender_bundle.joblib artifact.
+streamlit>=1.32,<2
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.2
 scikit-learn==1.6.1
-joblib>=1.3
+joblib==1.4.2
